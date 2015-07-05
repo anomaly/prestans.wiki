@@ -3,3 +3,4 @@ A Python 3 compatible ground up implementation of all features identified in Pre
 - testsuite implementation for all components of the framework
 - separation of parser and attribute filter packages from types
 - formal implementation of blueprint (ways implemented as a dictionary, change this to a formal concept, allows client side utilities to use a formal object paradigm)
+- lazy loading internal packages to allow independent use of types package
