@@ -16,6 +16,11 @@ Wish list:
 - Consistent implementation pattern for types allowing developers to implement custom types
 - Prestans defined way of declaring constants, client to generate constants as part of stubs
 
+CLI:
+
+- Documentation generation via Blueprint
+- Code generation
+
 Client:
 
 - Annotate properly for closure compiler
