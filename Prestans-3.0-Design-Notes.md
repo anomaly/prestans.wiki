@@ -12,3 +12,6 @@ Wish list:
 - Discussion on different response types for each code, consider stack traces
 - Uniform configuration using Class references not instances
 - Clean up code generation scripts
+- Restrict dynamic configuration of response template fields (via attribute filters)
+- Consistent implementation patter for types allowing developers to implement custom types
+- Prestans defined way of declaring constants, client to generate constants as part of stubs
