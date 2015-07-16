@@ -19,4 +19,5 @@ Wish list:
 Client:
 
 - Annotate properly for closure compiler
-- Map all Array functions?
+- Map all Array functions from goog.array?
+- Full unit testing
