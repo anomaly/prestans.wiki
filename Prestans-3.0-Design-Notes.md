@@ -9,5 +9,6 @@ A Python 3 compatible ground up implementation of all features identified in Pre
 Wish list:
 
 - Attribute filters should be aware of the model they originated from
-- Discussion on different response types for each code, might be able to do with stack traces
+- Discussion on different response types for each code, consider stack traces
 - Uniform configuration using Class references not instances
+- Clean up code generation scripts
