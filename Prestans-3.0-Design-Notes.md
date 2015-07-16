@@ -1,10 +1,11 @@
 A Python 3 compatible ground up implementation of all features identified in Prestans 2.0. 
 
-- testsuite implementation for all components of the framework
-- separation of parser and attribute filter packages from types
-- formal implementation of blueprint (ways implemented as a dictionary, change this to a formal concept, allows client side utilities to use a formal object paradigm)
-- lazy loading internal packages to allow independent use of types package
-- cleaner exception handling and logging, standardised messaging in exceptions
+- Testsuite implementation for all components of the framework
+- Separation of parser and attribute filter packages from types
+- Formal implementation of blueprint (ways implemented as a dictionary, change this to a formal concept, allows client side utilities to use a formal object paradigm)
+- Lazy loading internal packages to allow independent use of types package
+- Cleaner exception handling and logging, standardised messaging in exceptions
+- Ensure that entire code base is linted
 
 Wish list:
 
