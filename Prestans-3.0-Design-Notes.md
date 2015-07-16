@@ -20,6 +20,7 @@ CLI:
 
 - Documentation generation via Blueprint
 - Code generation
+- Drop development server ideas
 
 Client:
 
