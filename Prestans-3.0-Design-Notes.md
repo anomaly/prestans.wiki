@@ -16,6 +16,7 @@ Wish list:
 - Restrict dynamic configuration of response template fields (via attribute filters)
 - Consistent implementation pattern for types allowing developers to implement custom types
 - Prestans defined way of declaring constants, client to generate constants as part of stubs
+- Better definition of Parameter Sets, consider formalising this as a construct on the client
 
 CLI:
 
