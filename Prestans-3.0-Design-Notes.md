@@ -24,6 +24,7 @@ CLI:
 - Documentation generation via Blueprint
 - Code generation
 - Drop development server ideas
+- Generate model and filter in the same file
 
 Client:
 
