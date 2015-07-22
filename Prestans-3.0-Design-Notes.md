@@ -17,6 +17,7 @@ Wish list:
 - Consistent implementation pattern for types allowing developers to implement custom types
 - Prestans defined way of declaring constants, client to generate constants as part of stubs
 - Better definition of Parameter Sets, consider formalising this as a construct on the client
+- Use Prestans client to build REST clients, consume REST services and use models parameters sets to parse the response and request payload
 
 CLI:
 
