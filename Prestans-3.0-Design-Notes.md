@@ -31,3 +31,4 @@ Client:
 - Annotate properly for closure compiler
 - Map all Array functions from goog.array?
 - Full unit testing
+- Client: Add cancel by group functionality, could also have a priority
