@@ -32,3 +32,4 @@ Client:
 - Map all Array functions from goog.array?
 - Full unit testing
 - Client: Add cancel by group functionality, could also have a priority
+- Implement something similar to data adapters but for two regular client side objects. Usage is for when partial data needs to be merged back into an existing object (such as when using filters in a list/view setup)
