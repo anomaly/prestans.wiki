@@ -18,6 +18,7 @@ Wish list:
 - Prestans defined way of declaring constants, client to generate constants as part of stubs
 - Better definition of Parameter Sets, consider formalising this as a construct on the client
 - Use Prestans client to build REST clients, consume REST services and use models parameters sets to parse the response and request payload
+- Validation checks conditional on related model fields, ie field A is only valid if it matches field B (Very difficult!)
 
 CLI:
 
