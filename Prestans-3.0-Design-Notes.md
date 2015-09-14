@@ -34,3 +34,4 @@ Client:
 - Full unit testing
 - Client: Add cancel by group functionality, could also have a priority
 - Implement something similar to data adapters but for two regular client side objects. Usage is for when partial data needs to be merged back into an existing object (such as when using filters in a list/view setup)
+- Add a subdirectory called prestans which contains all JS code. That way all library files can be isolated from any top level util files/folders
